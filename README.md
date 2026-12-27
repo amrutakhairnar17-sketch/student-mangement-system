@@ -1,10 +1,12 @@
-Student Management System
+# Student Management System
 
-About the Project
+## About the Project
 
-The Student Management System is a menu-driven C++ application that helps manage student records using basic Data Structures and Algorithms concepts.
+The **Student Management System** is a menu-driven C++ application designed to manage student records using basic Data Structures and Algorithms concepts.
 
-Features
+It allows users to add, display, sort, and search student records efficiently.
+
+## Features
 
 - Add student records
 - Display all student records
@@ -15,7 +17,7 @@ Features
 - Search students using Linear Search
 - Search students using Binary Search
 
-Technologies Used
+## Technologies Used
 
 - C++
 - Structures
@@ -24,16 +26,27 @@ Technologies Used
 - Sorting Algorithms
 - Searching Algorithms
 
-How to Run
+## How to Run
 
-Compile:
+**1. Compile the program:**
 
+```bash
 g++ student.cpp -o student.exe
+```
 
-Run:
+**2. Run the program:**
 
+```bash
 ./student.exe
+```
 
-Author
+## Concepts Practiced
 
-Amruta Khairnar
+- Student record management
+- Data organization using structures
+- Sorting and searching techniques
+- Basic problem-solving using C++
+
+## Author
+
+**Amruta Khairnar**
